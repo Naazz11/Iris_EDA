@@ -69,4 +69,17 @@ Random Forest usually gives the best performance due to ensemble learning.
 ## 🚀 How to Run
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
+
+📌 **Key Learning Outcomes**
+
+Understanding supervised ML classification
+Feature scaling & preprocessing
+Model comparison
+Confusion matrix & classification report interpretation
+Data visualization techniques
+
+**👩‍💻 Author**
+
+Faryal Naz
+Computer Science Graduate | Aspiring Data Scientist
 python iris_classification.py
